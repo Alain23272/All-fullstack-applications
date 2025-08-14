@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+
+        body{
+            background-color: brown;
+            display: grid;
+            margin: 60px;
+            grid-template-rows: 50px 50px auto ;
+            grid-template-columns: 1fr 2fr 1fr;
+            grid-template-areas: 
+            "header header header" 
+            "search search right"
+            "left middle right";
+            height: 100vh;
+        }
+        .header{
+            grid-area: header;
+            background-color: beige;
+
+        }
+        .right{
+            grid-area: right;
+            background-color: greenyellow;
+        }
+        .search{
+            grid-area: search;
+            background-color: cyan;
+        }
+
+        .left{
+            grid-area: left;
+            background-color: blue;
+        }
+        .middle{
+            grid-area: middle;
+            background-color: yellow;
+        }
+    </style>
+</head>
+<body>
+    
+    <div class="header">Header </div>
+    <div class="right">Right </div>
+    <div class="left">Left </div>
+    <div class="middle">Middle </div>
+    <div class="search">Search</div>
+
+
+</body>
+</html>

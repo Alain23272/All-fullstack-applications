@@ -1,0 +1,27 @@
+package com.example.controller;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.web.bind.annotation.*;
+
+import com.example.service.Blog;
+import com.example.service.BlogManager;
+
+import java.util.List;
+
+@RestController
+@RequestMapping("/blog")
+public class BlogController {
+
+    @Autowired
+    private BlogManager service;
+
+    @PostMapping
+    public Blog createPost(@RequestBody Blog post) {
+        return service.savePost(post);
+    }
+
+    @GetMapping
+    public List<Blog> getPosts() {
+        return service.getAllPosts();
+    }
+}

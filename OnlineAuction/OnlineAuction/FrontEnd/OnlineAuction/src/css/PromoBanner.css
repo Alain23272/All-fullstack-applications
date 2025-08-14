@@ -1,0 +1,43 @@
+@keyframes moveBanner {
+    0% { transform: translateX(0); }
+    25% { transform: translateX(-100%); }
+    50% { transform: translateX(-200%); }
+    75% { transform: translateX(-300%); }
+    100% { transform: translateX(-400%); }
+}
+
+.promo-banner {
+    position: relative;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 20px 0;
+    overflow: hidden; /* Ensure content doesn't overflow */
+    animation: moveBanner 20s infinite; /* Apply animation */
+}
+
+.promo-banner-image {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto; /* Center the image horizontally */
+}
+
+.promo-banner-text {
+    position: absolute;
+    top: 10px; /* Position the text 10px from the top */
+    left: 10px; /* Position the text 10px from the left */
+    color: #fff; /* White text color */
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5); /* Add some shadow for better readability */
+}
+
+.promo-banner-text h2 {
+    margin: 0;
+    font-size: 2.5em;
+}
+
+.promo-banner-text p {
+    margin: 10px 0 0;
+    font-size: 1.2em;
+}

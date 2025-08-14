@@ -1,0 +1,92 @@
+.product-card {
+    display: flex;
+    flex-direction: column;
+    border: 1px solid #ddd;
+    border-radius: 20px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.05);
+    overflow: hidden;
+    transition: transform 0.5s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.5s;
+    margin: 10px;
+    background: white; /* Ensure the background is white */
+}
+
+.product-card:hover {
+    transform: translateY(-15px) scale(1.02);
+    box-shadow: 0 20px 30px rgba(0, 0, 0, 0.1);
+}
+
+.product-image {
+    width: 100%; /* Set a fixed width for the image */
+    height: 250px;
+    object-fit: cover; /* Ensure the image covers the area */
+    transition: transform 0.5s;
+}
+
+.product-card:hover .product-image {
+    transform: scale(1.1);
+}
+
+.product-content {
+    padding: 25px;
+    text-align: left; /* Align text to the left */
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start; /* Align content to the top */
+    flex-grow: 1; /* Allow content to grow */
+    background: linear-gradient(to bottom, transparent, rgba(0, 0, 0, 0.02));
+}
+
+.product-title {
+    font-size: 1.8em;
+    margin: 0 0 15px;
+    color: var(--primary-color); /* Set a dark color for the title */
+    font-weight: 700;
+}
+
+.product-description {
+    font-size: 1em;
+    color: #555; /* Set a dark color for the description */
+    margin: 0 0 10px;
+}
+
+.product-price {
+    font-size: 1.1em;
+    color: #000; /* Set a dark color for the price */
+    font-weight: bold;
+}
+
+.product-timer {
+    font-size: 1.2em;
+    color: var(--accent-color); /* Set a red color for the timer */
+    font-weight: 600;
+    text-align: center; /* Center align the timer */
+    margin-top: 10px;
+    background: rgba(231, 76, 60, 0.1);
+    padding: 10px;
+    border-radius: 10px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.product-timer i {
+    margin-right: 5px; /* Add some space between the icon and the text */
+}
+
+.social-share {
+    display: flex;
+    justify-content: center;
+    margin-top: auto; /* Push the social share icons to the bottom */
+    padding: 10px;
+    border-top: 1px solid #ddd; /* Add a top border to separate from content */
+}
+
+.social-share a {
+    color: #555;
+    margin: 0 10px;
+    font-size: 1.5em;
+    transition: color 0.3s;
+}
+
+.social-share a:hover {
+    color: #000;
+}

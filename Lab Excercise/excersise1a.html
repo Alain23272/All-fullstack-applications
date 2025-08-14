@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LAB EXCERSISE 1A</title>
+    <style>
+       
+
+        body {
+            display: grid;
+            font-family: Arial, sans-serif;
+            margin: 30px;
+            gap: 5px;
+            grid-template-areas:
+                'header header header header'
+                'box1 box2 box3 sidebar'
+                'main main main sidebar'
+                'footer footer footer footer';
+            grid-template-rows: 100px 200px 300px 100px;
+            grid-template-columns: 1fr 1fr 1fr 1fr;
+            height: 100vh;
+        
+        }
+
+        
+
+        .header {
+            grid-area: header;
+            background-color: #f5e1c0;
+            text-align: center;
+            line-height: 100px;
+        }
+
+        .smallbox1 {
+            grid-area: box1;
+            background-color: #00e5ff;
+            text-align: center;
+            line-height: 200px;
+        }
+
+        .smallbox2 {
+            grid-area: box2;
+            background-color: #00e5ff;
+            text-align: center;
+            line-height: 200px;
+        }
+
+        .smallbox3 {
+            grid-area: box3;
+            background-color: #00e5ff;
+            text-align: center;
+            line-height: 200px;
+        }
+
+        .sidebar {
+            grid-area: sidebar;
+            background-color: #7fff00;
+            text-align: center;
+            line-height: 500px;
+        }
+
+        .main {
+            grid-area: main;
+            background-color: #ffeb3b;
+            text-align: center;
+            line-height: 300px;
+        }
+
+        .footer {
+            grid-area: footer;
+            background-color: #0000ff;
+            text-align: center;
+            line-height: 100px;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+        <div class="header">Header</div>
+        <div class="smallbox1">Small box 1</div>
+        <div class="smallbox2">Small box 2</div>
+        <div class="smallbox3">Small box 3</div>
+        <div class="sidebar">Side bar</div>
+        <div class="main">Main content</div>
+        <div class="footer">Footer</div>
+    </div>
+</body>
+</html>

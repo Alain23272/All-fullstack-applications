@@ -1,0 +1,291 @@
+@import "slick-carousel/slick/slick.css";
+@import "slick-carousel/slick/slick-theme.css";
+
+:root {
+    --header-height: 70px;
+    --banner-height: 400px;
+    --main-padding: 20px;
+    --primary-color: #2C3E50;
+    --accent-color: #E74C3C;
+    --text-color: #ECF0F1;
+    --content-bg-color: #F9FAFB;
+    --content-text-color: #2C3E50;
+    --box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    --transition: all 0.3s ease;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+    font-family: Arial, sans-serif;
+    background-color: var(--content-bg-color);
+    
+}
+
+.app {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    width: 100%;
+}
+
+.header {
+    background: linear-gradient(135deg, var(--primary-color), var(--accent-color));
+    padding: 15px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+    box-shadow: var(--box-shadow);
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    height: var(--header-height);
+    color: var(--text-color);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: var(--transition);
+}
+
+.logo {
+    margin-left: 20px;
+}
+
+.nav-menu {
+    display: flex;
+    align-items: center;
+}
+
+.nav-menu ul {
+    display: flex;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-menu li {
+    margin: 0 15px;
+}
+
+.nav-menu a {
+    color: var(--text-color);
+    text-decoration: none;
+    font-size: 1em;
+    position: relative;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+    transition: var(--transition);
+}
+
+.nav-menu a::after {
+    content: '';
+    position: absolute;
+    bottom: -5px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: var(--text-color);
+    transition: var(--transition);
+}
+
+.nav-menu a:hover::after {
+    width: 100%;
+}
+
+.search-container {
+    flex-grow: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.search-bar {
+    width: 50%;
+    padding: 8px 40px 8px 20px; /* Add padding to the right for the icon */
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 1em;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    transition: var(--transition);
+}
+
+.search-bar:focus {
+    background: rgba(255, 255, 255, 0.2);
+    transform: translateY(-2px);
+}
+
+.search-button {
+    position: absolute;
+    right: calc(25% + 10px); /* Adjust based on the width of the search bar */
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: #ddd;
+    font-size: 1.2em;
+}
+
+.hamburger {
+    display: none;
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: var(--text-color);
+    font-size: 1.5em;
+}
+.banner-image {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto; /* Center the image horizontally */
+}
+
+.main-content {
+    margin-top: var(--main-padding);
+    padding: var(--main-padding);
+    background-color: var(--content-bg-color);
+    flex: 1; /* Ensure the main content takes up remaining space */
+    border: 1px solid var(--border-color); /* Add border around main content */
+    border-radius: 10px; /* Optional: Add rounded corners */
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* Optional: Add a subtle shadow */
+    margin: 20px;
+}
+
+.intro-text {
+    text-align: center;
+    margin-bottom: var(--main-padding);
+    color: var(--content-text-color);
+}
+
+
+.featured-products {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center; /* Center align the product boxes */
+    margin-top: 20px;
+}
+
+.promo-banner{
+    position: relative;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 20px 0;
+}
+
+.additional-text {
+    text-align: center;
+    margin-top: 20px;
+    color: var(--content-text-color);
+}
+
+
+@media (max-width: 768px) {
+    .nav-menu {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: var(--header-height);
+        left: 0;
+        width: 100%;
+        background-color: var(--header-bg-color);
+        text-align: center;
+    }
+
+    .nav-menu.open {
+        display: flex;
+    }
+
+    .nav-menu ul {
+        flex-direction: column;
+    }
+
+    .nav-menu li {
+        margin: 10px 0;
+    }
+
+    .hamburger {
+        display: block;
+        margin-right: 20px;
+    }
+
+    .search-container {
+        width: 100%;
+        justify-content: flex-end;
+    }
+
+    .search-bar {
+        width: 70%;
+    }
+
+    .search-button {
+        right: 15%;
+    }
+}
+
+.banner {
+    width: 100%;
+    background: linear-gradient(45deg, var(--primary-color), var(--accent-color));
+    text-align: center;
+    position: relative;
+    height: var(--banner-height);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: var(--text-color);
+    margin-top: var(--header-height); /* Add margin to push the banner below the header */
+    clip-path: polygon(0 0, 100% 0, 100% 85%, 0 100%);
+    padding: 60px 0;
+}
+
+.banner h1 {
+    margin: 0;
+    font-size: 2.5rem;
+}
+
+.banner p {
+    margin: 10px 0 0;
+    font-size: 1.2em;
+}
+
+.main-content {
+    margin-top: calc(var(--main-padding)); /* Adjust this value to decrease the space */
+    padding: var(--main-padding);
+    background-color: var(--content-bg-color);
+}
+
+.intro-text {
+    text-align: center;
+    margin-bottom: var(--main-padding);
+    color: var(--content-text-color);
+}
+
+.featured-products {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center; /* Center align the product boxes */
+    margin-top: 20px;
+}
+.footer {
+    background-color: var(--header-bg-color);
+    padding: 10px;
+    text-align: center;
+    border-top: 1px solid #ddd;
+    box-shadow: 0 -2px 4px rgba(0, 0, 0, 0.1);
+    position: relative;
+    bottom: 0;
+    width: 100%;
+    height: var(--header-height);
+    color: var(--text-color);
+}

@@ -1,0 +1,11 @@
+.product-list {
+    padding: 20px;
+    text-align: center;
+}
+
+.product-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); /* Set to 2 columns */
+    gap: 20px;
+    justify-content: center; /* Center align the product boxes */
+}

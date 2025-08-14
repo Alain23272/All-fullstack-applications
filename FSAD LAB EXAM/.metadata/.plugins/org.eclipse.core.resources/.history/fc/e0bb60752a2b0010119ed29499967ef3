@@ -1,0 +1,23 @@
+package com.example.service;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Service;
+
+import com.example.repository.BlogRepository;
+
+import java.util.List;
+
+@Service
+public class BlogManager {
+
+    @Autowired
+    private BlogRepository repository;
+
+    public Blog savePost(Blog post) {
+        return repository.save(post);
+    }
+
+    public List<Blog> getAllPosts() {
+        return repository.findAll();
+    }
+}
